@@ -1,1 +1,0 @@
-Welcome to the Atlanta Ruby User Group (atlrug4) wiki!
