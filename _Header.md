@@ -1,0 +1,2 @@
+Atlanta Ruby User Group
+=======================
